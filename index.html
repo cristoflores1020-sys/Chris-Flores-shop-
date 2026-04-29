@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chris Flores Shop</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: white;
+}
+
+header {
+    background: black;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 80px 20px;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(black, #1a0000);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.hero h1 {
+    font-size: 40px;
+    color: red;
+}
+
+.btn {
+    background: red;
+    padding: 12px 20px;
+    color: white;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+footer {
+    background: black;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#ai">Corrido AI</a>
+<a href="#letras">Letras</a>
+<a href="#colab">Colaboración</a>
+<a href="#sobre">Sobre mí</a>
+<a href="#contacto">Contacto</a>
+<a href="#tienda">Tienda</a>
+</nav>
+</header>
+
+<section id="inicio" class="hero">
+<h1>Chris Flores Shop</h1>
+<p>Letras exclusivas | Corridos personalizados | Estilo único</p>
+<button class="btn" onclick="window.location.href='#contacto'">Contáctame</button>
+</section>
+
+<section id="ai">
+<h2>Corrido Personalizado con AI</h2>
+<p>Te hago corridos bélicos, románticos o tristes totalmente personalizados.</p>
+<button class="btn">Pedir Corrido</button>
+</section>
+
+<section id="letras">
+<h2>¿Te interesa una letra?</h2>
+<div class="cards">
+<div class="card">
+<h3>Letra 1</h3>
+<p>Me Mama Esta Pinché Vida Neta Ya No Puedo Más, Noche Tras Noche Quemó Uno Pa Desetrezar... </p>
+</div>
+<div class="card">
+<h3>Letra 2</h3>
+<p>Mija, dime donde firmo
+Que por esos ojitos verdes yo te aguanto el ritmo
+Nomas, dame la hora y nos vamos de Shop
+Tu dime cuando...</p>
+</div>
+</div>
+</section>
+
+<section id="colab">
+<h2>Colaboración</h2>
+<p>Si eres artista o grupo y quieres trabajar conmigo, contáctame.</p>
+<button class="btn">Colaborar</button>
+</section>
+
+<section id="sobre">
+<h2>Sobre mí</h2>
+<p>Soy Chris Flores, compositor de Guerrero. Creo letras con estilo bélico, romántico y callejero.</p>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+<p>Mándame mensaje directo:</p>
+<button class="btn" onclick="window.open('https://wa.me/5217202381051')">WhatsApp</button>
+</section>
+
+<section id="tienda">
+<h2>Catálogo de Gorras</h2>
+<div class="cards">
+<div class="card">
+<h3>Gorra Negra</h3>
+<p>$300 MXN</p>
+<button class="btn">Comprar</button>
+</div>
+<div class="card">
+<h3>Gorra Roja</h3>
+<p>$350 MXN</p>
+<button class="btn">Comprar</button>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Chris Flores Shop</p>
+</footer>
+
+</body>
+</html>
